@@ -1,0 +1,10 @@
+{
+  "name": "node_docker_app",
+  "version": "1.0.0",
+  "description": "Aplicação web Node.js com Docker",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT"
+}
