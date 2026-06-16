@@ -85,7 +85,5 @@ node_docker_app/
 ├── index.js        # Servidor HTTP Node.js
 ├── package.json    # Metadados do projeto
 ├── Dockerfile      # Instruções para construir a imagem Docker
-├── .dockerignore   # Arquivos ignorados no build Docker
-├── .gitignore      # Arquivos ignorados pelo Git
 └── README.md       # Documentação do projeto
 ```
